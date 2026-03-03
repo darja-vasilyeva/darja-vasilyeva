@@ -14,7 +14,6 @@ Data Engineer с двухлетним опытом в Яндекс.Крауд (G
 ## __Проекты__
 
 * [Портфолио Я.Практикум](https://github.com/darja-vasilyeva/practicum_projects/tree/main)
-* Pet-проекты
 
 ## __Контакты__
 
